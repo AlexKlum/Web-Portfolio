@@ -7,7 +7,7 @@ const Projects = () => {
   const projects = [
     {
       title: "Local Lumber Project",
-      description: "Built for my fathers local wood supply company. \n\nI designed and developed a new website for his company, with a focus on showcasing their products and services. The site is built with a modern design and is fully responsive. \n\nThe site is not live yet, but you can view the code on my GitHub.",
+      description: "Built for my fathers local wood supply company. \n\nI designed and developed a new website for his company, with a focus on showcasing their products and services. The site is built with a modern design and is fully responsive. \n\nThe site is not live yet, but you can view the code on my GitHub via the link above.",
       image: "https://picsum.photos/seed/shop/800/500",
       tags: ["React", "TypeScript", "Tailwind", "Vite"],
       link: "https://github.com/AlexKlum/Mellby-Ved",
@@ -21,7 +21,7 @@ const Projects = () => {
     },
     {
       title: "Web Portfolio Project",
-      description: "My personal web portfolio, built with React and TypeScript. \n\nIt showcases my skills and projects in a clean, responsive, and user-friendly interface with animated background elements. \n\nIt's the site you are currently viewing, and you can view the code on my GitHub.",
+      description: "My personal web portfolio, built with React and TypeScript. \n\nIt showcases my skills and projects in a clean, responsive, and user-friendly interface with animated background elements. \n\nIt's the site you are currently viewing, and you can view the code on my GitHub via the link above.",
       image: "https://picsum.photos/seed/task/800/500",
       tags: ["React", "TypeScript", "Tailwind", "Vite"],
       link: "https://github.com/AlexKlum/Web-Portfolio",

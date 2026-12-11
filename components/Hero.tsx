@@ -13,7 +13,7 @@ const Hero = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-6 md:px-12 w-full pt-20 flex flex-col items-center text-center">
-      
+
       {/* Text Content */}
       <RevealOnScroll direction="up">
         <div className="flex flex-col items-center">
@@ -23,19 +23,19 @@ const Hero = () => {
           <h2 className="text-2xl md:text-3xl font-mono text-amber-400/90 mb-8 tracking-wide">
             Frontend Web Developer
           </h2>
-          
+
           <p className="text-slate-400 text-lg md:text-xl max-w-2xl mb-10 leading-relaxed font-light">
-            Frontend developer with hands-on internship experience, eager to grow in web development. 
-            Passionate about creating clean, responsive websites with modern technologies. 
+            Frontend developer with hands-on internship experience, eager to grow in web development.
+            Passionate about creating clean, responsive websites with modern technologies.
             Comfortable working independently on projects while also thriving in collaborative environments.
           </p>
 
-          {/* Action Buttons */}
+          {/* Buttons */}
           <div className="flex flex-wrap justify-center gap-4 mb-10">
-            
-            {/* Primary Button */}
-            <a 
-              href="#projects" 
+
+            {/* Projects Button */}
+            <a
+              href="#projects"
               onClick={(e) => scrollToSection(e, '#projects')}
               className="relative overflow-hidden group px-8 py-3 bg-indigo-600 hover:bg-indigo-500 text-white rounded-md font-bold transition-all shadow-xl shadow-indigo-600/20 active:scale-95"
             >
@@ -43,9 +43,9 @@ const Hero = () => {
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-0 h-0 bg-[radial-gradient(circle,rgba(255,255,255,0.3)_0%,transparent_70%)] rounded-full group-hover:w-64 group-hover:h-64 transition-all duration-500 ease-out"></div>
             </a>
 
-            {/* Secondary Button */}
-            <a 
-              href="#contact" 
+            {/* Contact Button */}
+            <a
+              href="#contact"
               onClick={(e) => scrollToSection(e, '#contact')}
               className="relative overflow-hidden group px-8 py-3 bg-slate-900 border border-slate-700 hover:bg-slate-800 text-white rounded-md font-bold transition-all active:scale-95"
             >
@@ -53,9 +53,9 @@ const Hero = () => {
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-0 h-0 bg-[radial-gradient(circle,rgba(255,255,255,0.15)_0%,transparent_70%)] rounded-full group-hover:w-64 group-hover:h-64 transition-all duration-500 ease-out"></div>
             </a>
 
-            {/* Tertiary Button */}
-            <a 
-              href="/resume.pdf" 
+            {/* View Resume Button */}
+            <a
+              href="/resume.pdf"
               className="relative overflow-hidden group px-8 py-3 bg-amber-400 hover:bg-amber-300 text-slate-950 rounded-md font-bold transition-all shadow-xl shadow-amber-400/20 active:scale-95"
             >
               <span className="relative z-10">View Resume</span>
